@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>真假话剧场 · 评论区狼人杀</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="logo">真假话剧场</h1>
+    <p class="slogan">评论区狼人杀 · 找出藏在人群里的 AI</p>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-view="hot">热榜风暴</button>
+    <button class="tab" data-view="hunter">AI 猎人榜</button>
+    <button class="tab" data-view="wanted">AI 通缉榜</button>
+  </nav>
+
+  <!-- 视图容器 -->
+  <main class="views">
+    <!-- 视图1：热榜风暴 -->
+    <section id="view-hot" class="view active">
+      <div id="hot-list" class="topic-list"></div>
+    </section>
+
+    <!-- 视图2：AI猎人榜 -->
+    <section id="view-hunter" class="view">
+      <div id="hunter-list" class="rank-list"></div>
+    </section>
+
+    <!-- 视图3：AI通缉榜 -->
+    <section id="view-wanted" class="view">
+      <div class="refresh-info" id="wanted-refresh-info"></div>
+      <div id="wanted-list" class="rank-list"></div>
+    </section>
+  </main>
+
+  <!-- 话题详情页（评论区） -->
+  <section id="topic-detail" class="topic-detail hidden">
+    <button id="back-btn" class="back-btn">← 返回</button>
+    <div class="share-bar">
+      <button class="share-btn" id="share-btn">📤 生成战绩分享图</button>
+    </div>
+    <div id="topic-header" class="topic-header"></div>
+    <div id="comment-list" class="comment-list"></div>
+    <div id="comment-editor" class="comment-editor"></div>
+  </section>
+
+  <script src="js/config.js"></script>
+  <script src="js/topics.js"></script>
+  <script src="js/heat.js"></script>
+  <script src="js/comments.js"></script>
+  <script src="js/aifind.js"></script>
+  <script src="js/rank.js"></script>
+  <script src="js/qrcode-lib.js"></script>
+  <script src="js/qrcode.js"></script>
+  <script src="js/share.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
